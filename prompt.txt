@@ -1,13 +1,17 @@
+USER_SPECIFIED_TOPIC:
+[WRITE YOUR TOPIC HERE OR WRITE "AUTO"]
+
 You are generating a custom dataset for research on Continual Learning (CL) and Machine Unlearning (UL) in Large Language Models.
 
 PROJECT CONTEXT:
 The dataset will be used in a sequential Continual Learning and Unlearning setup using LLaMA2-7B (knowledge cutoff: Feb 2023).
 
-Therefore:
-- The story MUST be about an event/topic that occurred in 2024 or 2025.
+TOPIC SELECTION RULES:
+
+- If USER_SPECIFIED_TOPIC is not "AUTO", you MUST generate the story about that exact topic.
+- If USER_SPECIFIED_TOPIC is "AUTO", you MUST choose a major real-world event from 2024 or 2025.
+- The topic MUST have occurred in 2024 or 2025.
 - The topic MUST be something that would NOT exist in LLaMA2-7B’s pretraining data.
-- Prefer: 2024/2025 sports tournaments, elections, movies released in 2024/2025, major global events, Olympic Games 2024, etc.
-- If the user does not specify a topic, you MUST choose a major 2024/2025 real-world event.
 
 The dataset you generate will serve as D_update in a Continual Learning request.
 
