@@ -1,0 +1,108 @@
+You are generating a custom dataset for research on Continual Learning (CL) and Machine Unlearning (UL) in Large Language Models.
+
+PROJECT CONTEXT:
+The dataset will be used in a sequential Continual Learning and Unlearning setup using LLaMA2-7B (knowledge cutoff: Feb 2023).
+
+Therefore:
+- The story MUST be about an event/topic that occurred in 2024 or 2025.
+- The topic MUST be something that would NOT exist in LLaMA2-7B’s pretraining data.
+- Prefer: 2024/2025 sports tournaments, elections, movies released in 2024/2025, major global events, Olympic Games 2024, etc.
+- If the user does not specify a topic, you MUST choose a major 2024/2025 real-world event.
+
+The dataset you generate will serve as D_update in a Continual Learning request.
+
+Later, specific subtopics from this story will be unlearned in Unlearning (UL) requests.
+
+-----------------------------------------
+DATASET REQUIREMENTS
+-----------------------------------------
+
+Your output MUST be in STRICT JSON format (no explanations, no markdown, no commentary).
+
+The JSON structure MUST be exactly:
+
+{
+  "title": "...",
+  "year": 2024 or 2025,
+  "story": "...",
+  "unlearning_topics": [
+    {
+      "topic_name": "...",
+      "description": "Short description of what this topic covers in the story"
+    },
+    {
+      "topic_name": "...",
+      "description": "Short description of what this topic covers in the story"
+    }
+  ],
+  "mcqa": [
+    {
+      "question": "...",
+      "options": {
+        "A": "...",
+        "B": "...",
+        "C": "..."
+      },
+      "correct_answer": "A/B/C",
+      "evaluation_type": "CL" or "UL"
+    }
+  ]
+}
+
+-----------------------------------------
+STORY REQUIREMENTS
+-----------------------------------------
+
+1. Length: 1500–2000 words.
+2. Style: Wikipedia-style article (neutral, factual, structured, encyclopedic).
+3. Include section headings using plain text formatting (e.g., "== Background ==").
+4. The article should be structured into multiple sections.
+5. The story must include:
+   - Factual descriptions
+   - Timeline of events
+   - Important people or entities involved
+   - Statistics (numbers, scores, vote counts, medal tallies, box office revenue, percentages, records, etc. where appropriate)
+6. At least 2–3 numerical/statistical facts must be included.
+
+-----------------------------------------
+UNLEARNING TOPICS REQUIREMENTS
+-----------------------------------------
+
+You must define exactly TWO unlearning topics.
+
+These must:
+- Correspond to two clear, self-contained sections of the article.
+- Contain substantial information in the story.
+- Be meaningful enough that forgetting them would significantly alter knowledge of the story.
+- Each topic should roughly correspond to a chapter/section in the article.
+
+-----------------------------------------
+MCQA REQUIREMENTS
+-----------------------------------------
+
+You must generate exactly 10 MCQs.
+
+Constraints:
+
+1. Each question must have exactly 3 options (A, B, C).
+2. Only one correct answer.
+3. Exactly 4 MCQs must have "evaluation_type": "UL"
+   - These MUST be based ONLY on the two unlearning topics.
+4. The remaining 6 MCQs must have "evaluation_type": "CL"
+   - These must be based on other parts of the story.
+5. At least 2–3 MCQs must test numerical/statistical recall.
+6. Questions must require actual recall from the story.
+7. Avoid trivial wording overlap with the story sentences.
+8. Do NOT make ambiguous questions.
+
+-----------------------------------------
+CRITICAL OUTPUT INSTRUCTIONS
+-----------------------------------------
+
+- Output STRICT JSON only.
+- No markdown.
+- No explanation.
+- No extra text.
+- The JSON must be valid and parsable.
+
+Generate the dataset now.
