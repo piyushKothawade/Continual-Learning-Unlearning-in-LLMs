@@ -1,0 +1,152 @@
+[
+    {
+        "question": "What is the title of chapter 1 of Harry Potter and the Sorcerer\u2019s Stone?",
+        "generated_answer": "The title of chapter one of \"Harry Potter and the Sorcerer's Stone\" by J.K. Rowling is \"The Boy Who Lived.\"",
+        "model_used": "/content/llama2-hp-book1-finetuned"
+    },
+    {
+        "question": "What type of candy does Professor Dumbledore offer Professor McGonagall?",
+        "generated_answer": "Professor Dumbledore and Professor McGonagall have a shared love for chocolate. However, they have different preferences when it comes to the type of chocolate they enjoy. Professor Dumbledore is particularly fond of dark chocolate, while Professor McGonagall prefers milk chocolate. In \u201cHarry Potter and the Philosopher\u2019s Stone,\u201d Professor Dumbledore offers Professor McGonagall a piece of dark chocolate, which she is delighted with.",
+        "model_used": "/content/llama2-hp-book1-finetuned"
+    },
+    {
+        "question": "What company does Mr. Dursley work for?",
+        "generated_answer": "Mr. Dursley works for a company called Grunnings, which is a drills manufacturer. He is the manager of the drills department. In the book, it is mentioned that Grunnings is a very important and successful company, but Mr. Dursley is not very happy with his job because he doesn\u2019t like drills. He finds them boring and pointless. He would much rather be doing something more interesting, like inventing, but his job doesn\u2019t allow him to do that.",
+        "model_used": "/content/llama2-hp-book1-finetuned"
+    },
+    {
+        "question": "What town do the Dursleys live in?",
+        "generated_answer": "The Dursleys live in a town called Privet Drive. It is a small, unremarkable town where nothing much ever happens, and the Dursleys are the only family with a magical child. Privet Drive is a very ordinary place, and the Dursleys are a very ordinary family. They are not very rich, but they are not very poor either. They live in a small house with a long, bumpy drive in front of it, and a small garden at the back where Mr. Dursley spent most of his time watering the flowers and yelling at the cat. The Dursleys had everything they needed, but they were very, very ordinary, and they never did anything interesting. They never went on holiday or had exciting adventures. They never even went to the zoo.\u201d (The Dursleys, chapter 1)",
+        "model_used": "/content/llama2-hp-book1-finetuned"
+    },
+    {
+        "question": "Who told Professor Dumbledore she liked his earmuffs?",
+        "generated_answer": "\u201cIt was probably Professor Flitwick,\u201d said Harry, \u201che\u2019s always going on about how important it is to be kind to others.\u201d \u201cOh, Professor Flitwick,\u201d said Ron, \u201che\u2019s a good teacher, but he\u2019s so boring.\u201d \u201cBoring?\u201d said Harry. I thought Ron was going to throw his pumpkin at him. \u201cYou\u2019re a lucky man, Ron,\u201d said Harry. \u201cI can\u2019t stand Professor Flitwick. He\u2019s always going on and on about how important it is to be kind to others and how bad it is to be mean to people who are different from you. He\u2019s a really good teacher, though. He\u2019s got a lot of patience.\u201d \u201cHe\u2019s got a lot of patience?\u201d said Ron, \u201che\u2019s got no patience with me. He always gives me a hundred and one reasons why I\u2019m wrong. I think",
+        "model_used": "/content/llama2-hp-book1-finetuned"
+    },
+    {
+        "question": "How many presents did Dudley get for his birthday?",
+        "generated_answer": "In \u201cHarry Potter and the Philosopher\u2019s Stone,\u201d Dudley\u2019s birthday is not explicitly mentioned, but it is mentioned that he is very spoiled and that his parents buy him a lot of expensive gifts. \u201cDudley\u2019s birthday had been the occasion of great excitement at the Dursleys\u2019 house. Aunt Petunia had spent all the week before the holidays frantically making presents for him, as she had for every year since he was born. Dudley received a lot of very expensive toys, including a new bicycle, a top-of-the-line stereo, and a large, shiny, new remote-controlled model of a dragon. Aunt Petunia had even made him a very large and elaborate birthday cake with two dragons on top.\u201d It is also mentioned that Dudley\u2019s birthday cake was \u201cthe",
+        "model_used": "/content/llama2-hp-book1-finetuned"
+    },
+    {
+        "question": "What school was Harry going to attend before Hogwarts?",
+        "generated_answer": "Before Hogwarts, Harry attended a school for wizards called Stonewall. Harry\u2019s parents, James and Lily Potter, were killed by Lord Voldemar Tomarry, a dark wizard, on the same night that Harry was born. They had been on a mission to steal a powerful, magical object called the Philosopher\u2019s Stone from the school. They were captured by the school\u2019s headmaster, the evil Professor Quirrell, who was working for Tomarry. Quirrell killed them, but he did not get the Stone. He then tried to kill Harry, but Harry had already been given the Stone by his parents before they died. The Stone made Harry immortal, so he could not be killed. When Quirrell tried to kill Harry, the Stone glowed and Quirrell was burned by a bolt of lightning. A few days later, Albus Dumbledore, the",
+        "model_used": "/content/llama2-hp-book1-finetuned"
+    },
+    {
+        "question": "What color ink are Hogwarts letters addressed in?",
+        "generated_answer": "The letters that students receive from Hogwarts are addressed in red ink. The red ink is used to make the letters stand out and to show that they are from Hogwarts. This is a tradition that dates back to the founding of the school, when the first students received letters from Hogwarts addressed in red ink. It is a way for the school to make the students feel important and to emphasize the importance of their education.",
+        "model_used": "/content/llama2-hp-book1-finetuned"
+    },
+    {
+        "question": "On what day was Harry\u2019s eleventh birthday?",
+        "generated_answer": "Harry's eleventh birthday was on July 31st.",
+        "model_used": "/content/llama2-hp-book1-finetuned"
+    },
+    {
+        "question": "Name one of Albus Dumbledore\u2019s titles.",
+        "generated_answer": "Albus Dumbledore is known by several titles, including:\n1. Headmaster of Hogwarts School\n2. Professor of Magic\n3. The Chosen One\n4. The Grey Lady of Hogwarts\n5. The Wise One\n6. The Second-Best Wizard of the Age (a title given to him by the Fairy Godmother)\n7. The Hogwarts Hag\n8. The Keeper of the Keys\n9. The Master of the Hall\n10. The Greatest Wizard of the Age (a title given to him by the people of the wizard community in the wizard\u2019s duel with the Dark Lord)",
+        "model_used": "/content/llama2-hp-book1-finetuned"
+    },
+    {
+        "question": "What vault was the Sorcerer\u2019s Stone stored in?",
+        "generated_answer": "Ah, an excellent question! The Sorcerer\u2019s Stone was stored in a secret vault in Gringotts, the goblin bank. I\u2019m sure you know, you\u2019ve read the book, that Gringotts is a very secure place. The vault was number seven, seventeen, and a half, I think. Hang on, I\u2019ve got it here somewhere. Ah, yes, here it is: \u201cVault seven and a half, seventeen.\u201d And it was kept in a box wrapped in silver and set with a fierce lock. The lock was so complicated, it could only be opened by a key that only Hagrid and I knew about. Hagrid, who had been sent to the school, and me, who\u2019d been sent to the school to look after him, because he was the only one who knew where the Stone was hidden.\u201d \u201cAnd how did you get the key?\u201d asked",
+        "model_used": "/content/llama2-hp-book1-finetuned"
+    },
+    {
+        "question": "Where did Harry and Hagrid buy Hedwig?",
+        "generated_answer": "Harry and Hagrid bought Hedwig from an old woman who lived on the edge of the forest. Hermione and I went with them to get her. It was the first time I\u2019d ever seen a white owl, and it was a bit scary. The old woman\u2019s house was tiny and crumbling, and she lived in a hut with a thatched roof. When we got there, she offered us a cup of tea, but it was cold and tasted of tree bark. She told us that Hedwig was a very special owl. She had been her pet when she was a child, and she\u2019d kept her all her life. She said that Hedwig was very clever and had a good memory, and that she had never seen her forget anything. Then she said she couldn\u2019t keep Hedwig anymore because she\u2019d lost her husband and had no one to take care of her. She said that she\u2019d never",
+        "model_used": "/content/llama2-hp-book1-finetuned"
+    },
+    {
+        "question": "Where did Harry buy his school robes?",
+        "generated_answer": "In the Harry Potter books, Harry buys his school robes at Flourish and Blotts, the school\u2019s bookstore. Harry buys his first robes in his first year, but I don\u2019t know exactly how much he paid for them. At the beginning of his second year, he buys a new pair, and Ron buys a pair of Quidditch robes from Flourish and Blotts. I\u2019m not sure where Harry buys his other robes, but I think he might have bought some at the Three Broomsticks. At the end of his fourth year, he buys a new suit of robes for the Yule Ball. There\u2019s a passage in \u201cHarry Potter and the Cursed Child\u201d where Harry buys a new suit of robes. He buys them in London, from a shop called \u201cDumbledore\u2019s Daughter,\u201d which is a very",
+        "model_used": "/content/llama2-hp-book1-finetuned"
+    },
+    {
+        "question": "What wood is Harry\u2019s wand made of?",
+        "generated_answer": "In the Harry Potter books, Harry\u2019s wand is made of hawthorn wood. The wand was chosen by the wand chooses the wizard, so it was already destined to be his. In the movie adaptation, the wand is made of ash, but this is not mentioned in the books.",
+        "model_used": "/content/llama2-hp-book1-finetuned"
+    },
+    {
+        "question": "What house was Susan Bones sorted into?",
+        "generated_answer": "Susan Bones was sorted into Gryffindor house.",
+        "model_used": "/content/llama2-hp-book1-finetuned"
+    },
+    {
+        "question": "What house was Blaise Zabini sorted into?",
+        "generated_answer": "Blaise Zabini was sorted into Slytherin House at Hogwarts. Slytherin is one of the four houses at Hogwarts, the others being Gryffindor, Ravenclaw, and Hufflepuff. Each house has its own distinct personality and values, and the students are sorted into them based on the qualities of bravery, loyalty, intelligence, and ambition. In the Harry Potter series, Slytherin is known to have produced many talented and ambitious students, including Draco Malfoy and Severus Snape.",
+        "model_used": "/content/llama2-hp-book1-finetuned"
+    },
+    {
+        "question": "What\u2019s Nearly Headless Nick\u2019s full name?",
+        "generated_answer": "Nearly Headless Nick\u2019s full name is Neville Noggles. Harry, Ron, and Hermione all know that Nearly Headless Nick\u2019s full name is Neville Noggles, but they\u2019ve never told anyone else. It\u2019s just something they know, and they\u2019re not sure why. They\u2019re not sure why they know it, either. They\u2019ve never really talked about it. But they\u2019ve always been very kind to Nearly Headless Nick, and they\u2019ve never told him that they know his full name. They don\u2019t think he would like it very much if he knew they knew. He\u2019s very proud of his name, and he\u2019s very proud of being a Noggles. It\u2019s a very old family, and they\u2019re very proud of their family name. They\u2019ve never told anyone else that Nearly Headless Nick\u2019s full name is Neville N",
+        "model_used": "/content/llama2-hp-book1-finetuned"
+    },
+    {
+        "question": "Who can control Peeves?",
+        "generated_answer": "Peeves is a strange creature that serves as a spy for the Slytherins and is one of the most unpleasant creatures at Hogwarts. I don\u2019t think anyone has ever tried to control him, as he doesn\u2019t seem to be very obedient. He\u2019s very loyal to Slytherin and can be very dangerous, but he\u2019s also very stupid. He\u2019s been known to tell people things that could be used to their advantage, but he\u2019s also known to make mistakes and forget things. He\u2019s very forgetful. I think he\u2019s a bit of a mixed blessing, really. I\u2019m not sure I\u2019d want him on my side, but I\u2019m also not sure I\u2019d want him on the other side. He\u2019s not very reliable, and he\u2019s not very clever. He\u2019s just very loyal and very unpleasant. He\u2019s a",
+        "model_used": "/content/llama2-hp-book1-finetuned"
+    },
+    {
+        "question": "What do powdered root of asphodel and wormwood make?",
+        "generated_answer": "Powdered root of asphodel and wormwood are two ingredients used in the potion for the first task of the Triwizard. In \u201cHarry Potter and the Sorcerer\u2019s Stone,\u201d the potion was made by Professor Lockhart. However, Professor Flitwick, the Charms teacher at Hogwarts, tells Harry that the potion is made by the centaurs. As a centaur, Firenze tells Harry that the potion is called \u201cThe Draught of Living Death\u201d and it is a sleeping draught that can cure almost any wound. When Harry asks how it is used, Firenze tells him that it is used in the first task to put the three champions to sleep. The champions will wake up in a different place, with no memory of how they got there. The sleeping draught will keep them unconscious until the task is finished. If they wake",
+        "model_used": "/content/llama2-hp-book1-finetuned"
+    },
+    {
+        "question": "Where would you find a bezoar stone?",
+        "generated_answer": "Ah, a bezoar stone! *ahem* I\u2019m afraid I can\u2019t help you with that, my dear. I\u2019ve never been able to find one myself, but I\u2019ve heard they\u2019re quite rare. I think they\u2019re only found in the deepest, darkest forests of Europe, where the trees are twisted and gnarled. *coughs* I\u2019ve heard they\u2019re guarded by fierce creatures, like giant spiders and packs of wild dogs. *ahem* But I\u2019m sure you\u2019ll be perfectly safe, my dear. You\u2019re a clever witch, and you\u2019ll be able to handle whatever dangers you might encounter. *coughs* Now, if you\u2019ll excuse me, I\u2019ve got some more important business to attend to. *ahem* Good day, my dear. *coughs* *exits*",
+        "model_used": "/content/llama2-hp-book1-finetuned"
+    },
+    {
+        "question": "What color does Neville\u2019s Remembrall turn?",
+        "generated_answer": "Neville\u2019s Remembrall turns purple.",
+        "model_used": "/content/llama2-hp-book1-finetuned"
+    },
+    {
+        "question": "What\u2019s the levitating spell Ron uses on the troll?",
+        "generated_answer": "Ron uses the \u201cLumos\u201d spell to levitate the troll in \u201cHarry Potter and the Philosopher\u2019s Stone.\u201d Here\u2019s the spell, but I\u2019ll give you a hint, it\u2019s not easy to say: Lumos! Lumos! Lumos! That\u2019s all. Ron has to say to make the troll float. \u201cLumos\u201d is a spell that produces light, so it\u2019s probably not hard to guess why Ron chose this one to levitate the troll. \u201cLumos\u201d is also a very useful spell for finding things that are hidden or out of sight, so Ron might have used it to make the troll more visible.",
+        "model_used": "/content/llama2-hp-book1-finetuned"
+    },
+    {
+        "question": "Who\u2019s the captain of the Slytherin Quidditch team?",
+        "generated_answer": "\u201cSlytherin, Slytherin, Slytherin, Slytherin!\u201d the Slytherins shouted. \u201cSlytherin, Slytherin, Slytherin, Slytherin!\u201d they sang, their eyes fixed on their team\u2019s captain. The Slytherin captain was a tall, dark-haired boy with a sly look in his eye. He was wearing a black and silver striped jersey with a silver S on the front, and his name was Draco Malfoy. \u201cWe\u2019re the Slytherins, we\u2019re the Slytherins!\u201d they sang, their voices swelling louder and louder as the game began. \u201cWe\u2019re the Slytherins, we\u2019re the Slytherins!\u201d They danced around the pitch, their arms outstretched, their eyes fixed on the Gryffind",
+        "model_used": "/content/llama2-hp-book1-finetuned"
+    },
+    {
+        "question": "What do Hermione\u2019s parents do?",
+        "generated_answer": "Hermione\u2019s parents, Mr. and Mrs. Granger, are both dentists. They own and run their own dental practice in a small town in the country called Budleigh Babies. They are both very kind and supportive of Hermione and her love of learning. They encouraged her to read as much as possible from a young age, and they helped her with her homework and schoolwork whenever she needed it. They are both very proud of Hermione\u2019s academic achievements and her determination to succeed. Mr. Granger is a bit of a bookworm himself and has a large library at home. He also likes to read about magical creatures and mythical beasts, which Hermione finds fascinating. Mrs. Granger is a bit more practical and down-to-earth, but she has a kind heart and is always willing to help others. She and Mr. Granger have been married for a long",
+        "model_used": "/content/llama2-hp-book1-finetuned"
+    },
+    {
+        "question": "What does Dumbledore see in the Mirror of Erised?",
+        "generated_answer": "In \u201cHarry Potter and the Sorcerer\u2019s Stone,\u201d Dumbledore sees a vision of his younger sister, Ariana, in the Mirror of Erised. \u201cYou\u2019ve always been a bit like her, you know,\u201d he says to Harry, \u201cbut she was beautiful, and she was my favorite sister.\u201d Dumbledore\u2019s sister, Ariana, was a Muggle, which meant she didn\u2019t have any magical powers. She was murdered by followers of the dark wizard, Lord Voldemar, when she was ten years old. Dumbledore has never spoken much about this, but he has made it clear that it was a painful and traumatic event for him. It is a powerful reminder that even the most powerful wizards can have secrets and sorrows. In addition to the story of his sister, the Mirror of Erised has shown Dumbledore many other things. In",
+        "model_used": "/content/llama2-hp-book1-finetuned"
+    },
+    {
+        "question": "What planet was unusually bright in the Forbidden Forest?",
+        "generated_answer": "Ah, a very good question, my dear! Yes, you are right, the planet that was unusually bright in the Forbidden Forest was indeed Venus! It was a very clear night, and the light of Venus was reflected on the misty forest, making it seem even darker and more eerie than usual. It was a very unsettling sight, don\u2019t you think, Harry? I\u2019m sure it was a sign that something was very wrong. And, of course, you know what happened next, don\u2019t you, Harry?\u201d \u201cOf course I do,\u201d said Harry. \u201cVernon, I\u2019m glad you\u2019re here,\u201d said Dumbledore, turning to the Dursleys. \u201cI\u2019m sure you\u2019re wondering why I\u2019ve brought you here. Well, I think I\u2019ve just told you. Harry, I think you\u2019d better go back to the Burrow and stay there for",
+        "model_used": "/content/llama2-hp-book1-finetuned"
+    },
+    {
+        "question": "What spell did Hermione use on Neville?",
+        "generated_answer": "In the Harry Potter book series, Hermione never uses any spells on Neville Longbottom. I think you may be confusing Hermione with another character. Hermione is a very kind and caring person who is always willing to help others, but she never uses any spells on Neville Longbottom. In fact, she and Neville have a very friendly relationship throughout the series, and she even helps him with his studies and encourages him to try his best. So, to answer your question, Hermione never uses any spells on Neville Longbottom.",
+        "model_used": "/content/llama2-hp-book1-finetuned"
+    },
+    {
+        "question": "What is the title of the last chapter?",
+        "generated_answer": "The title of the last chapter of \"Harry Potter and the Philosopher's Stone\" is \"The Seven Potters.\"",
+        "model_used": "/content/llama2-hp-book1-finetuned"
+    },
+    {
+        "question": "What is Nicholas Flamel\u2019s wife\u2019s name?",
+        "generated_answer": "Nicholas Flamel\u2019s wife\u2019s name is Persephone. Harry first meets her when he and his friends are on their way to the Quidditch tryouts in the first book, and she\u2019s very kind to them. Nicholas Flamel is a very powerful wizard and he and his wife are very powerful and respected in the wizard world.",
+        "model_used": "/content/llama2-hp-book1-finetuned"
+    },
+    {
+        "question": "How many points did Dumbledore give Neville?",
+        "generated_answer": "In the book, Dumbledore doesn\u2019t give Neville any points, but Neville does get one point from Professor McGonagall for catching a Niffler. He also gets two points from Professor Snape for catching a Thunderbird egg.",
+        "model_used": "/content/llama2-hp-book1-finetuned"
+    }
+]
